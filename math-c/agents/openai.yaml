@@ -1,0 +1,4 @@
+interface:
+  display_name: "C 模式 · 数学自主探索"
+  short_description: "先隐藏现成方法，让我自己构造解法，遇到错误优先用反例检验"
+  default_prompt: "用 $math-c 陪我做一次数学探索。先只给问题，让我自己想办法，最后再对照已有方法。"

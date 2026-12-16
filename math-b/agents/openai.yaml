@@ -1,0 +1,4 @@
+interface:
+  display_name: "B 模式 · 数学引导探索"
+  short_description: "先让我试，再沿我的思路逐步提示，留出关键推导让我完成"
+  default_prompt: "用 $math-b 带我研究一道数学题。先让我尝试，卡住时一次给一个提示。"
